@@ -1,6 +1,6 @@
 {
-  "versionName": "1.9.6",
-  "notes": "Novidades da versão 1.9.6:\r\n• Manutenção: componentes do Expo atualizados com as correções mais recentes.\r\n• Diagnóstico: quando a atualização automática não consegue abrir a instalação, o motivo fica registrado para facilitar a correção.\r\n• Inclui a 1.9.5 (abrir o app de PASSAGEIRO da 99 não aciona mais o RodaCerta).",
-  "apk": "RodaCerta-1.9.6.apk",
-  "size": 46742168
+  "versionName": "1.9.7",
+  "notes": "Novidades da versão 1.9.7:\r\n• Balão aparece mesmo com o RodaCerta (ou outro app) aberto na frente: o leitor agora lê o cartão de oferta que a Uber/99 mostra por cima.\r\n• Relatar um problema: botão \"Relatar\" no topo do Copiloto e dá para anexar até 3 prints da tela.\r\n• Copiloto mais esperto: explica por que uma oferta ficou vermelha (mostra o filtro que reprovou), entende perguntas sobre entregas/Pacote, cores e nota do balão, código de acesso e mais de 500 jeitos de perguntar.",
+  "apk": "RodaCerta-1.9.7.apk",
+  "size": 47004887
 }
