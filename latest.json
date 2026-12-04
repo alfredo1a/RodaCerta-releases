@@ -1,6 +1,6 @@
 {
-  "versionName": "1.9.8",
-  "notes": "Novidades da versão 1.9.8:\r\n• Balão por cima de outro app corrigido de vez: a oferta da Uber que aparece com o RodaCerta (ou outro app) na frente agora é lida também quando a Uber mostra o cartão de um jeito diferente (testado ao vivo).\r\n• Relatar um problema: ao enviar, aparece \"Recebido ✅\" com o número do protocolo, e a lista mostra o número de cada relato.\r\n• Copiloto: digitar só \"erro\", \"bug\" ou \"problema\" já abre o Relatar.",
-  "apk": "RodaCerta-1.9.8.apk",
-  "size": 46992275
+  "versionName": "1.9.9",
+  "notes": "Novidades da versão 1.9.9:\r\n• Leitura do cartão da Uber por cima de outro app mais precisa: o texto do RodaCerta que fica atrás do cartão não entra mais na leitura.\r\n• Nota do passageiro lida mesmo quando a tela mostra \"484\" no lugar de \"4,84\".\r\n• Privacidade: o relato de problema não revela quais outros apps você usa.\r\n• Copiloto com 614 perguntas: explica Priority, Radar de Viagens, \"+R$ incluído\", \"Est. de R$/km\", 1,1x da 99, 99 Negocia/inDrive (quanto pedir), corrida em dinheiro, taxa da plataforma, corrida longa com volta vazia, custos fixos e \"meu relato chegou?\".",
+  "apk": "RodaCerta-1.9.9.apk",
+  "size": 47006727
 }
