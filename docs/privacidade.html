@@ -17,27 +17,33 @@
 </head>
 <body>
 <h1>Política de privacidade do RodaCerta</h1>
-<p class="data">Válida a partir de 18 de dezembro de 2026.</p>
+<p class="data">Válida a partir de 19 de dezembro de 2026.</p>
 
-<p>O RodaCerta é um aplicativo para motoristas de aplicativo (Uber, 99, inDrive e particulares) que calcula se uma corrida vale a pena, conta os quilômetros do turno e mostra o lucro real. Ele foi feito para funcionar <strong>no seu celular</strong>: não tem cadastro, não tem conta, não mostra anúncios e não vende nem compartilha seus dados.</p>
+<p>O RodaCerta é um aplicativo para motoristas de aplicativo (Uber, 99, inDrive e particulares) que calcula se uma corrida vale a pena, conta os quilômetros do turno e mostra o lucro real. Ele foi feito para funcionar <strong>no seu celular</strong>: não tem cadastro, não tem conta, não mostra anúncios e não vende seus dados. O que sai do celular, e quando, está no item 4.</p>
 
 <h2>1. O que fica só no seu celular</h2>
-<p>Tudo o que você cadastra ou que o app registra fica guardado no armazenamento do próprio aparelho e <strong>não é enviado para nenhum servidor</strong>:</p>
+<p>Tudo o que você cadastra ou que o app registra fica guardado no armazenamento do próprio aparelho e <strong>não é enviado para servidores do RodaCerta</strong> (a exceção é o relato de problema, que só você envia):</p>
 <ul>
   <li>dados do veículo (marca, modelo, placa, consumo, preços de combustível ou energia);</li>
   <li>corridas, ganhos, gorjetas, gastos, manutenções, metas e filtros;</li>
   <li>turnos e quilômetros rodados, com o bairro de embarque e de destino;</li>
-  <li>ofertas de corrida lidas na tela e as perguntas feitas ao Copiloto (que responde no próprio celular).</li>
+  <li>ofertas de corrida lidas na tela e as perguntas feitas ao Copiloto (que responde no próprio celular);</li>
+  <li>um diário técnico do que o leitor viu nas telas dos apps de motorista, para achar erros (dá para desligar e apagar).</li>
 </ul>
+<p>Se o backup automático do Android estiver ligado no seu celular, o próprio Android pode guardar uma cópia dos dados do app na <strong>sua</strong> conta Google. Você controla isso em Configurações → Google → Backup; o RodaCerta não tem acesso a essa cópia.</p>
 
 <h2>2. Localização</h2>
-<p>Quando você inicia um turno, o RodaCerta usa a localização precisa do celular, <strong>inclusive com o app em segundo plano</strong>, para separar os quilômetros rodados vazio, a caminho do passageiro e em corrida, e para calcular o gasto real com combustível. Uma notificação fica visível enquanto o turno está aberto. A localização é usada apenas para esses cálculos, fica no celular e para de ser coletada quando você encerra o turno ou desliga a permissão nas configurações do Android.</p>
-<p>A localização só sai do celular se <strong>você mesmo</strong> tocar em “compartilhar minha localização” (ou no botão de ajuda), e nesse caso ela vai para o app ou contato que você escolher.</p>
+<p>Quando você inicia um turno, o RodaCerta coleta a localização precisa do celular, <strong>mesmo quando o app está fechado ou não está em uso (em segundo plano)</strong>, para separar os quilômetros rodados vazio, a caminho do passageiro e em corrida, para calcular o gasto real com combustível e para registrar o bairro das corridas. O app mostra um aviso antes de pedir essa permissão. Uma notificação fica visível enquanto o turno está aberto. O trajeto fica no celular, a localização não é usada para anúncios e para de ser coletada quando você encerra o turno ou desliga a permissão nas configurações do Android.</p>
+<p>A localização sai do celular em dois casos:</p>
+<ul>
+  <li>para descobrir o <strong>nome do bairro</strong> de uma corrida, a posição daquele momento é consultada no serviço de mapas do Android (Google);</li>
+  <li>quando <strong>você mesmo</strong> toca em “compartilhar minha localização” (ou no botão de ajuda): ela vai para o app ou contato que você escolher.</li>
+</ul>
 
 <h2>3. Leitura automática das ofertas (serviço de Acessibilidade)</h2>
-<p>Se você ativar a leitura automática, o RodaCerta usa a API de Acessibilidade do Android para <strong>ler o texto das ofertas de corrida</strong> exibidas nos apps de motorista (Uber, 99 e inDrive): valor, distâncias, tempo e nota do passageiro. Com isso ele mostra a análise em um balão e percebe quando a corrida foi aceita, quando o passageiro embarcou e quando a viagem terminou. Quando o texto não está disponível, o app pode ler a imagem da oferta com reconhecimento de texto feito no próprio celular.</p>
+<p>Se você ativar a leitura automática, o RodaCerta usa a API de Acessibilidade do Android para <strong>ler o texto das ofertas de corrida</strong> exibidas nos apps de motorista (Uber, 99 e inDrive): valor, distâncias, tempo, nota do passageiro e endereços de embarque e destino. Com isso ele mostra a análise em um balão e percebe quando a corrida foi aceita, quando o passageiro embarcou e quando a viagem terminou. Quando o texto não está disponível, o app pode ler a imagem da oferta com reconhecimento de texto feito no próprio celular.</p>
 <ul>
-  <li>Só o conteúdo desses apps de motorista é lido. Senhas, mensagens e outros apps não são lidos.</li>
+  <li>Só o conteúdo desses apps de motorista é lido. Senhas, mensagens e o conteúdo de outros apps não são lidos. Dos outros apps, o serviço vê só qual está na frente, para esconder o balão.</li>
   <li>O RodaCerta nunca toca na tela, nunca aceita nem recusa corridas por você.</li>
   <li>O que é lido fica no celular. Só sai se você enviar um relato de problema (item 4).</li>
   <li>O app pede seu consentimento antes de abrir a tela de ativação, e você pode desligar a leitura a qualquer momento nas configurações de Acessibilidade do Android.</li>
@@ -48,13 +54,23 @@
   <tr><th>Quando</th><th>O que é enviado</th><th>Para onde</th></tr>
   <tr>
     <td>Você envia um <strong>relato de problema</strong> (Ajustes → Relatar um problema, ou pelo Copiloto)</td>
-    <td>A descrição que você escreveu e o diário técnico recente do app, ambos <strong>com endereços, coordenadas, telefones, e-mails, CPF e placas removidos</strong> antes do envio; modelo do celular, versão do Android e do app; e, se você escolher, até 3 prints.</td>
+    <td>A descrição que você escreveu e o diário técnico recente do app, ambos <strong>com endereços, coordenadas, telefones, e-mails, CPF e placas removidos</strong> antes do envio; os valores de corridas e gastos que constarem no diário; seus ajustes e filtros; modelo do celular, versão do Android e do app; e, se você escolher, até 3 prints.</td>
     <td>Um servidor do RodaCerta na Cloudflare, que registra o relato num repositório privado do desenvolvedor no GitHub. Os prints ficam guardados por até 180 dias em endereço aleatório. O servidor do RodaCerta não guarda o seu endereço IP: só um resumo temporário, apagado em até 2 horas, usado para barrar abuso.</td>
   </tr>
   <tr>
     <td>Ao abrir o app</td>
-    <td>Consulta de atualização: versão do app, plataforma e canal de atualização.</td>
+    <td>Consulta de atualização: versão do app, plataforma, canal de atualização, um identificador aleatório desta instalação e, se o app falhou ao abrir, o registro da falha. Como em todo acesso à internet, o servidor recebe o endereço IP.</td>
     <td>Serviço de atualizações da Expo (EAS Update). Instalações pela Google Play também são atualizadas pela própria Play.</td>
+  </tr>
+  <tr>
+    <td>Ao usar o reconhecimento de texto da leitura automática (ML Kit, do Google)</td>
+    <td>Métricas técnicas: modelo do celular, versão do Android e do app, identificador da instalação, desempenho e códigos de erro. <strong>A imagem e o texto lidos não são enviados.</strong></td>
+    <td>Google, para diagnóstico e estatísticas de uso do ML Kit.</td>
+  </tr>
+  <tr>
+    <td>Ao registrar o bairro de uma corrida</td>
+    <td>A posição daquele momento.</td>
+    <td>O serviço de mapas do Android (Google), que devolve o nome do bairro.</td>
   </tr>
   <tr>
     <td>Você faz uma <strong>pergunta por voz</strong> ao Copiloto</td>
@@ -67,7 +83,7 @@
     <td>Somente o app ou contato que você escolher na tela de compartilhamento.</td>
   </tr>
 </table>
-<p>Toda comunicação pela internet é feita com criptografia (HTTPS). O RodaCerta não usa ferramentas de análise, publicidade nem rastreamento.</p>
+<p>Toda comunicação pela internet é feita com criptografia (HTTPS). O RodaCerta não usa publicidade nem rastreia você entre apps; as únicas estatísticas técnicas são as da Expo e do ML Kit, descritas acima.</p>
 
 <h2>5. Permissões do Android</h2>
 <ul>
@@ -78,7 +94,7 @@
 </ul>
 
 <h2>6. Seus direitos e como apagar seus dados</h2>
-<p>Como os dados ficam no seu celular, você tem controle total: <strong>Ajustes → Apagar tudo</strong> remove todos os dados do app, e desinstalar o RodaCerta também os apaga. Para pedir a exclusão de um relato de problema já enviado, ou exercer qualquer direito previsto na Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018), envie um relato pelo próprio app pedindo a exclusão e informando o número do relato, se tiver.</p>
+<p>Como os dados ficam no seu celular, você tem controle total: <strong>Ajustes → Apagar tudo</strong> remove todos os dados do app, inclusive o diário técnico, e desinstalar o RodaCerta também os apaga do aparelho. Para pedir a exclusão de um relato de problema já enviado, ou exercer qualquer direito previsto na Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018), envie um relato pelo próprio app pedindo a exclusão e informando o número do relato, se tiver.</p>
 
 <h2>7. Crianças</h2>
 <p>O RodaCerta é destinado a motoristas adultos e não é direcionado a menores de 18 anos.</p>
@@ -87,6 +103,6 @@
 <p>Se esta política mudar, a nova versão será publicada neste mesmo endereço, com a data atualizada no topo. Mudanças que ampliem o que sai do celular serão avisadas dentro do app.</p>
 
 <h2>9. Contato</h2>
-<p>Dúvidas e pedidos sobre privacidade: no app, em <strong>Ajustes → Relatar um problema</strong>.</p>
+<p>Dúvidas e pedidos sobre privacidade: no app, em <strong>Ajustes → Relatar um problema</strong>, ou pelo e-mail de contato do desenvolvedor que aparece na página do RodaCerta na Google Play.</p>
 </body>
 </html>
